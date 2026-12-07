@@ -1,0 +1,41 @@
+{
+  "name": "openquestion-devnet",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "smoke:devnet": "node scripts/smoke-devnet.cjs"
+  },
+  "overrides": {
+    "@solana/wallet-adapter-base": "0.9.27",
+    "@solana/wallet-standard-wallet-adapter-react": "1.1.4"
+  },
+  "dependencies": {
+    "@anchor-lang/core": "1.0.1",
+    "@pm-amm/sdk": "0.2.0",
+    "@solana/spl-token": "0.4.14",
+    "@solana/wallet-adapter-base": "0.9.27",
+    "@solana/wallet-adapter-phantom": "0.9.28",
+    "@solana/wallet-adapter-react": "0.15.39",
+    "@solana/wallet-adapter-solflare": "0.6.32",
+    "@solana/web3.js": "1.98.4",
+    "buffer": "6.0.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "5.2.0",
+    "esbuild": "0.28.2",
+    "playwright": "1.65.2",
+    "typescript": "5.9.3",
+    "vite": "7.3.8"
+  }
+}
